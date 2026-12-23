@@ -12,11 +12,7 @@
 
 ### About me
 
-Backend-разработчик с 4 годами коммерческого опыта. Создаю внутренние сервисы, CRM-системы и интеграции, автоматизирую бизнес-процессы и отчетность. Работаю с Go и Python, интересуюсь системным дизайном, Open Source и практическим применением ИИ.
-
-- Разработал CRM для маркетингового агентства с нуля.
-- Сократил число запросов к OpenAI API примерно на 40% за счет кэширования.
-- Автоматизировал учет рабочего времени и отчетность через Telegram-бота и Google Sheets.
+Backend developer with 4 years of professional experience. I build internal services, CRM systems, and API integrations, and automate business processes and reporting. My main languages are Go and Python. I'm interested in system design, open source, and practical applications of AI.
 
 ### Tech stack
 
@@ -57,6 +53,4 @@ Backend-разработчик с 4 годами коммерческого оп
 ### Open Source
 
 **Telegram for macOS** · [PR #2385](https://github.com/TelegramMessenger/telegram-macos/pull/2385) · `Merged`
-
-В рамках [работы над кросс-платформенностью клиента](https://github.com/TelegramMessenger/telegram-macos/issues/1542) убрал зависимость от AppKit в шести файлах тестов DocumentXPC на Swift, исправил проверку прозрачных снимков окна в Python и добавил регрессионные тесты.
 
