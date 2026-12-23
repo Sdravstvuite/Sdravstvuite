@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://t.me/Sdravstvuite"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@Sdravstvuite-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Sdravstvuite&amp;style=flat-square&amp;color=475569&amp;label=Profile%20views">
 </p>
 
 ---
@@ -46,6 +47,8 @@ Backend developer with 4 years of professional experience. I build internal serv
 **Automation & AI**
 
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-6366F1?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-475569?style=flat-square)
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
